@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Knowledge Base International Schools</title>
+  <desc id="d">Knowledge in Humility. Crèche to SSS3 in Apapa, Moniya, Ibadan.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2E5C"/><stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#g)"/>
+  <circle cx="1050" cy="60" r="150" fill="#fff" fill-opacity=".05"/>
+  <circle cx="1130" cy="260" r="110" fill="#fff" fill-opacity=".05"/>
+  <text x="70" y="120" fill="#fff" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="700">Knowledge Base</text>
+  <text x="70" y="180" fill="#fff" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="700">International Schools</text>
+  <rect x="70" y="203" width="64" height="4" rx="2" fill="#F5C451"/>
+  <text x="70" y="248" fill="#E6F2F1" font-family="system-ui, 'Segoe UI', Arial, sans-serif" font-size="22" letter-spacing="3">KNOWLEDGE IN HUMILITY</text>
+</svg>
