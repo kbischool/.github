@@ -31,7 +31,6 @@ This organisation hosts the school's public GitHub Pages site and the digital re
 | --- | --- | --- |
 | **School website** | Admissions, academics, facilities, ICT and news | [Live](https://kbischools.com.ng/) · [Code](https://github.com/kbischool/kbischool.github.io) |
 | **KBI Portal** | Attendance registers, score sheets and report cards, built on Termbook | Part of the school website |
-| **KBIS Fee Portal** | Fee and school information for families and staff | Private school system |
 
 ## STEM partnership
 
